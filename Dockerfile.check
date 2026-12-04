@@ -1,0 +1,8 @@
+FROM byteforge-python-stack:3.12
+USER root
+COPY vendor /tmp/vendor
+COPY requirements.txt /tmp/requirements.txt
+RUN python -m pip install --no-index --no-deps --require-hashes --find-links=/tmp/vendor -r /tmp/requirements.txt
+COPY . /workspace
+USER 10001:10001
+WORKDIR /workspace

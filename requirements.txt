@@ -1,0 +1,1 @@
+fixture-dep==1.0.0 --hash=sha256:baa9b7d526d59cafe7e9c2cb58382f4bda029cd69e99628833dbfaf7a3d11028
